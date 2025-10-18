@@ -1,0 +1,11 @@
+-- Instructions for creating an admin user:
+-- 1. Go to your Supabase dashboard
+-- 2. Navigate to Authentication > Users
+-- 3. Click "Add user" and create a user with email and password
+-- 4. Use this email/password to login at /auth/login
+-- 
+-- Example admin credentials (you should change these):
+-- Email: admin@thefancygiftstore.com
+-- Password: (set a secure password)
+--
+-- This script is just documentation - actual user creation must be done in Supabase dashboard
